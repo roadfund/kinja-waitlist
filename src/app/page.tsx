@@ -51,7 +51,7 @@ export default function Home() {
       <section className="px-6 pt-20 pb-24 sm:px-10" aria-labelledby="how-it-works">
         <div className="mx-auto max-w-6xl">
           <p className="text-sm font-medium uppercase tracking-widest text-moss">How it works</p>
-          <h2 id="how-it-works" className="mt-3 max-w-xl text-3xl font-bold leading-tight tracking-tight sm:text-4xl">One record, from the farm gate to the buyer.</h2>
+          <h2 id="how-it-works" className="mt-3 max-w-xl text-3xl font-bold leading-tight tracking-tight sm:text-4xl">From the farm, to the buyer.</h2>
           <ol className="mt-10 grid gap-4 lg:grid-cols-3">
             {steps.map((step, index) => (
               <li className="rounded-[1.4rem] bg-cream p-6" key={step.title}>
