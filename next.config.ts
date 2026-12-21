@@ -6,6 +6,9 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: { "/opengraph-image": ["./src/app/_og/**/*"] },
   cacheComponents: true,
   partialPrefetching: true,
+  experimental: {
+    agentUpgrade: "security",
+  },
   async headers() {
     return [{
       source: "/:path*",
