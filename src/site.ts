@@ -1,8 +1,11 @@
 // The public address of the site, used for share previews and canonical links.
-// Set NEXT_PUBLIC_SITE_URL once you have a custom domain; Vercel's production URL is the fallback.
+// Deployed builds, previews included, point at the live domain so shared links and canonicals never
+// carry a *.vercel.app address. NEXT_PUBLIC_SITE_URL overrides it; local dev uses localhost.
+const productionUrl = "https://waitlist.kinja.app";
+
 function resolveSiteUrl(): string {
   if (process.env.NEXT_PUBLIC_SITE_URL) return process.env.NEXT_PUBLIC_SITE_URL;
-  if (process.env.VERCEL_PROJECT_PRODUCTION_URL) return `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`;
+  if (process.env.VERCEL) return productionUrl;
   return "http://localhost:3000";
 }
 
